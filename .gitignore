@@ -1,0 +1,57 @@
+# ----------------------
+# Python virtual environment
+# ----------------------
+ismy/
+venv/
+ENV/
+env/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# ----------------------
+# Python packaging
+# ----------------------
+*.egg
+*.whl
+*.dist-info/
+*.egg-info/
+build/
+dist/
+
+# ----------------------
+# Jupyter Notebook
+# ----------------------
+.ipynb_checkpoints
+
+# ----------------------
+# Logs and temp files
+# ----------------------
+*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+*.out
+
+# ----------------------
+# IDEs / Editors
+# ----------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ----------------------
+# Environment / credentials
+# ----------------------
+.env
+.env.*
+secrets.json
+
+# ----------------------
+# macOS / Windows
+# ----------------------
+.DS_Store
+Thumbs.db
+desktop.ini
